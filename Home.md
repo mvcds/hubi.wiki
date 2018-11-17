@@ -46,8 +46,9 @@ I personally embed a git repository, dedicated to the domain files, as a [subtre
 
 Whenever you want to share domain knowledge with different stakeholders, especially people who wouldn't look at the code.
 
-When it comes to code, it really worthes when your domain allows you to do so. If it doesn't, you're only going to be reusing another project's domain perspective which may be slightly different from what you want, causing weird changes on the domain files.
+When it comes to code, it really worthes when your domain allows you to do so. If it doesn't, you're only going to be reusing another project's domain perspective which may be slightly different from what you want, causing weird changes on the domain files just to accommodate one project's needs - something which would be mittigated with [contexts][contexts].
 
 [ORM]: https://en.wikipedia.org/wiki/Schema_migration
 [UbiquitousLanguage]: https://martinfowler.com/bliki/UbiquitousLanguage.html
 [subtree]: https://www.atlassian.com/blog/git/alternatives-to-git-submodule-git-subtree
+[contexts]: https://github.com/mvcds/hubi/issues/33
