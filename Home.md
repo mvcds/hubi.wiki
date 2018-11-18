@@ -15,6 +15,14 @@ attributes:
   - name: name
     description: How to address the person
     required: true
+  - name: eyes
+  - description: The color of the user's eyes
+  - deprecated:
+    - message:
+        We've discovered that this is a useless information for us.
+        Will be deprecated soon
+    - error: false
+    required: false
   - name: birthday
     comment: This field was added later
     type: date
