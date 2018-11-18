@@ -1,10 +1,10 @@
-`Hubi` is like a [database migration tool][ORM] but for [ubiquitous language][UbiquitousLanguage] i.e. through versioned files you have:
+`Hubi` is like a [database migration tool][ORM] but for [ubiquitous language][UbiquitousLanguage] i.e. it reads some of your versioned files to write code, data schema and documents. By automating this, you have: 
 
-1. Documented [language of the domain][UbiquitousLanguage]: it's easier for people to catch up on your domain and spot errors on how it is modeled;
+1. A documented [language of the domain][UbiquitousLanguage]: it's easier for people to catch up on your domain and spot errors on how it is modeled;
 
-2. A repeatable structure: it's possible to automate **part** of the software/documents writting relative to your domain. keeping it consistent;
+2. A repeatable structure: it's possible to automate **part** of the software/documents writing relative to your domain. keeping it consistent;
 
-3. Domain progress: it's easy to check how the domain has evolved over time.
+3. The domain progress: it's easy to check how the domain has evolved over time.
 
 # Example
 ```yaml
@@ -46,7 +46,7 @@ I personally embed a git repository, dedicated to the domain files, as a [subtre
 
 Whenever you want to share domain knowledge with different stakeholders, especially people who wouldn't look at the code.
 
-When it comes to code, it really worthes when your domain allows you to do so. If it doesn't, you're only going to be reusing another project's domain perspective which may be slightly different from what you want, causing weird changes on the domain files just to accommodate one project's needs - something which would be mittigated with [contexts][contexts].
+When it comes to code, it really worthes when your domain allows you to do so. If it doesn't, you're only going to be reusing another project's domain perspective which may be slightly different from what you want, causing weird changes on the domain files just to accommodate one project's needs - something which would be mitigated with [contexts][contexts].
 
 [ORM]: https://en.wikipedia.org/wiki/Schema_migration
 [UbiquitousLanguage]: https://martinfowler.com/bliki/UbiquitousLanguage.html
