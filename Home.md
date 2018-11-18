@@ -31,7 +31,7 @@ attributes:
 
 You just read this file and understood that the domain it belongs to has the concept of users which needs to be "translated" into the code, and, if storage is necessary, into a data schema too.
 
-When this file changes, someone has to apply those to the codebase and database. If your domain is concentrated into one project that's simple, but if you have domain knowledge spread across different projects, with only humans working on it, there's a change that from times to times someone will forget to update all something properly, especially when it doesn't trigger any CI error.
+When this file changes, someone has to apply those to the codebase and database. If your domain is concentrated into one project that's simple, but if you have domain knowledge spread across different projects, with only humans working on it, there's a change that from times to times someone will forget to update something properly, especially when it doesn't trigger any CI error.
 
 (In both scenarios documentation is seldom updated)
 
