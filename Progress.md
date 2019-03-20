@@ -7,4 +7,4 @@ We're going slow. At the moment there are two projects and one milestone.
 
 ## Milestones
 
-After the [MVP](https://github.com/mvcds/hubi/milestone/1), my goal is that people consider Hubi as [a serious tool](https://github.com/mvcds/hubi/milestone/2) to work with. Not so coincidentally, things which are lovable are also in the serious tool P
+After the [MVP](https://github.com/mvcds/hubi/milestone/1), my goal is that people consider Hubi as [a serious tool](https://github.com/mvcds/hubi/milestone/2) to work with. Not so coincidentally, most things which are lovable are also in the serious tool =P
